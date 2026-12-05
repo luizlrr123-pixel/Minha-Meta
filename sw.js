@@ -1,1 +1,2 @@
+// Rota Financeira 2.5
 self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>/rota|minha/i.test(k)).map(k=>caches.delete(k)));await self.clients.claim()})()));
